@@ -13,17 +13,17 @@ extension DispatchTimeInterval {
     var nanoseconds: UInt64? {
         switch self {
         case let .seconds(value):
-            return UInt64(value) * 1_000_000_000
+            UInt64(value) * 1_000_000_000
         case let .milliseconds(value):
-            return UInt64(value) * 1_000_000
+            UInt64(value) * 1_000_000
         case let .microseconds(value):
-            return UInt64(value) * 1000
+            UInt64(value) * 1000
         case let .nanoseconds(value):
-            return UInt64(value)
+            UInt64(value)
         case .never:
-            return nil
+            nil
         @unknown default:
-            return nil
+            nil
         }
     }
 

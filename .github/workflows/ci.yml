@@ -9,7 +9,7 @@ on:
       - '.swiftlint.yml'
       - ".github/workflows/**"
       - "Package.swift"
-      - "Source/**"
+      - "Sources/**"
       - "Tests/**"
 
 permissions:
